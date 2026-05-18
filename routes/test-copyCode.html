@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Copy code Minimalist</title>
+</head>
+<body>
+
+    <h3>Teks untuk Disalin:</h3>
+    <input type="text" id="myText" value="Kode-Garansi-Super-Rahasia">
+    
+    <button id="myButton">Salin</button>
+
+    <script>
+        // Ambil elemen dari HTML
+        const btn = document.getElementById('myButton');
+        const txt = document.getElementById('myText');
+
+        // Tambahkan event saat tombol di-klik
+        btn.addEventListener('click', function() {
+            // Salin isi dari input teks ke clipboard
+            navigator.clipboard.writeText(txt.value);
+            
+            // Beri tahu pengguna bahwa teks sudah disalin (opsional)
+            alert("Teks sudah disalin: " + txt.value);
+        });
+    </script>
+
+</body>
+</html>
